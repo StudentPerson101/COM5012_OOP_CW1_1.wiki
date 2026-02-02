@@ -5,9 +5,13 @@ NFR - non-functional requirement
 
 # 1) Functional requirements (Functions/Services)
 A. User & access services
+
 FR1 – Authentication: Users can log in with a username/password.
+
 FR2 – Role-based access: The system restricts actions based on role (Member, Librarian, Administrator).
+
 FR3 – View account info (Member): Members can view their current loans (what they have borrowed and due dates).
+
 
 B. Catalogue / search services
 FR4 – Search books: Members (and staff) can search by title and/or author.
