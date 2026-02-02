@@ -3,7 +3,7 @@ Welcome to the COM5012_OOP_CW1_1 wiki!
 FR - functional requirement
 NFR - non-functional requirement
 
-1) Functional requirements (Functions/Services)
+# 1) Functional requirements (Functions/Services)
 A. User & access services
 FR1 – Authentication: Users can log in with a username/password.
 FR2 – Role-based access: The system restricts actions based on role (Member, Librarian, Administrator).
