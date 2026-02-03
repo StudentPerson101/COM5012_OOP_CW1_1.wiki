@@ -1,3 +1,7 @@
+
+[p1 - requirements - 1.txt](https://github.com/user-attachments/files/25030861/p1.-.requirements.-.1.txt)
+
+
 1) Functional requirements (Functions/Services)
 A. User & access services
 FR1 – Authentication: Users can log in with a username/password.
