@@ -41,15 +41,17 @@
 
 
 # 2) Non-functional requirements (Quality attributes / constraints)
-- **NFR1** – Performance: Core actions (search, borrow, return, reserve) should complete quickly (e.g., near-instant for typical class-size datasets).
-- **NFR2** – Security: Passwords must not be stored in plain text (use hashing). Enforce role-based permissions for all privileged actions.
+
+**NFR1** – Performance: Core actions (search, borrow, return, reserve) should complete quickly (e.g., near-instant for typical class-size datasets).
+
+**NFR2** – Security: Passwords must not be stored in plain text (use hashing). Enforce role-based permissions for all privileged actions.
 
 **NFR3** – Data integrity & consistency:
 - A book cannot be borrowed by two members at once.
 - Status transitions must be valid (e.g., only “Borrowed” can be “Returned”).
 - Borrow limit (5) and reservation expiry (3 days) must always be enforced.
 
-- **NFR4** – **Reliability & error handling**: The system must handle invalid inputs gracefully (unknown book ID, wrong credentials, trying to reserve an available book, etc.) without crashing.
+**NFR4** – **Reliability & error handling**: The system must handle invalid inputs gracefully (unknown book ID, wrong credentials, trying to reserve an available book, etc.) without crashing.
 
 **NFR5** – **Maintainability (OO design)**: Code should be modular and readable, demonstrating OO principles:
 - **Encapsulation**: internal state hidden behind methods (e.g., status changes only via methods).
