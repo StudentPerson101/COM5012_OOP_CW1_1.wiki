@@ -1,0 +1,1 @@
+![alt](https://github.com/StudentPerson101/COM5012_OOP_CW1_1/blob/main/p2%20-%20class%20diagram%20(UML)%20-%201.png)
